@@ -1,3 +1,6 @@
+### why this topic matters as it relates to what you are studying in this module.
+- # Customer service and communication skills are important in all walks of life and I feel its getting worse and worse in todays society.  I think that its important to know what is expected in this role I will be going into and thats why this topic is important.  
+
 ## What role does the help desk professional play within an organization, particularly in relation to customers?
 - Help desk professionals are the first line of defense.  They are there to great and help the customer to the best of there ability and hopefully solve the issue and provide a great experience for the customer. 
 
