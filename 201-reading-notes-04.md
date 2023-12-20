@@ -1,3 +1,5 @@
+## This subject is important because it helps lay the basic formula on how to break down and issue and a game plan on how to fix it. 
+
 ## What should you do if multiple issues are happening simultaneously during troubleshooting?
 - If more than one issue is happening at once.  Focus on one issue at a time.  If it is time sensitive focus on most important first. 
 
